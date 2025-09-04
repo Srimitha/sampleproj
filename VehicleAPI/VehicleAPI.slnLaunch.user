@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "VehicleAPI\\VehicleAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "VehicleAPI.AppHost\\VehicleAPI.AppHost.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
